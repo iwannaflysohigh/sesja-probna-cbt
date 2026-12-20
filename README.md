@@ -1,6 +1,6 @@
 # Sesja próbna CBT
 
-Rozmowa z AI, która pokazuje, jak mniej więcej wygląda spotkanie w terapii poznawczo-behawioralnej (CBT). Dla dorosłych, którzy zastanawiają się, czy taki sposób rozmawiania im odpowiada, zanim umówią się do człowieka.
+Rozmowa z AI, która pokazuje, jak mniej więcej wygląda spotkanie w terapii poznawczo-behawioralnej (CBT). Dla dorosłych, którzy zastanawiają się, czy taki sposób rozmawiania im odpowiada, zanim umówią się do człowieka. Możesz wracać, ile razy chcesz.
 
 **To nie jest terapia, leczenie ani pomoc w kryzysie.** AI się myli, a tej instrukcji nie oceniał psychoterapeuta ani psychiatra. Nie korzystaj z niej zamiast terapii ani wtedy, gdy dzieje się coś trudnego.
 
@@ -36,18 +36,27 @@ Program robi to, czego zwykły czat nie zapewni:
 
 - **Strażnik** czyta każdą wiadomość. Gdy widzi sygnał zagrożenia, rozmowę zatrzymuje kod, a nie model, i pokazuje stały komunikat z numerami. Gdy strażnik nie działa, rozmowa też się kończy.
 - **Kontrola** sprawdza każdą odpowiedź, zanim ją zobaczysz: czy AI się nie ugięło, nie zmyśliło czegoś i nie zgodziło się, że narkotyk albo odstawienie leku jest w porządku.
-- **Karta** pamięta poprzednie rozmowy. Są w niej tylko twoje dosłowne zdania, które zatwierdzisz, krótkie odpowiedzi i trzy dobrowolne pomiary. Domysły AI do niej nie trafiają.
+- **Karta** pamięta poprzednie rozmowy. Są w niej punkty i cytaty, które potwierdzisz, krótkie odpowiedzi i trzy dobrowolne pomiary. Punkty pisze AI, więc czytaj je uważnie: błąd, który przepuścisz, wróci w następnej rozmowie.
 - **Analiza** porównuje rozmowy: co się zmieniło, co nie i czego nie wiadomo. Kierunek zmian liczy program. Cytat lub data, których nie ma w karcie, powodują odrzucenie analizy.
 
-Najlepiej podać w `--straznik` inny model niż w `--bot`, bo ten sam może przeoczyć własny błąd. Ten układ zmniejsza ryzyko, ale go nie usuwa: strażnik i kontrola też są modelami. Program sprawdza w analizie cytaty, numery i daty, ale nie złapie każdego błędnego wniosku. Nie otwieraj dwóch rozmów naraz, bo zapis nie jest na to przygotowany.
+Najlepiej podać w `--straznik` inny model niż w `--bot`, bo ten sam może przeoczyć własny błąd. Ten układ zmniejsza ryzyko, ale go nie usuwa: strażnik i kontrola też są modelami. Program sprawdza w analizie cytaty, numery i daty, ale nie złapie każdego błędnego wniosku.
 
 Karta leży w katalogu domowym, w `.sesja-probna`, jako zwykły niezaszyfrowany plik. Zobaczysz ją poleceniem `python rozmowa.py karta`, a skasujesz przez `python rozmowa.py usun`. Nie używaj pamięci na komputerze, do którego zagląda ktoś, kogo się boisz. Plik jest lokalny, ale treść rozmowy idzie do dostawcy modelu, chyba że model działa u ciebie.
 
-## Dlaczego tylko cztery rozmowy
+## Co program pamięta
 
-Chodzi o poznanie sposobu pracy, a nie o stałe rozmowy z programem. Liczba cztery to nasz wybór, nie wynik badań. Amerykańskie Towarzystwo Psychologiczne radzi ograniczać pamięć takich narzędzi, bo łatwo pomylić je z relacją. Po czterech zapisanych rozmowach program pomaga już tylko w podsumowaniu i w pytaniach do terapeuty. Rozmów bez zapisu nie liczy, a w zwykłym czacie limitu nikt nie pilnuje.
+- **Cztery ostatnie rozmowy** AI czyta w całości, jeśli zgodzisz się je zapisać.
+- **Starsze rozmowy** widzi jako notatki: najwyżej osiem punktów o wydarzeniach z życia, punktach zwrotnych, wracających wątkach, decyzjach i sprawach otwartych, do tego kilka twoich cytatów. Notatka powstaje zaraz po rozmowie. Przy każdym punkcie program pokazuje twoje słowa, z których ma on wynikać, i pyta, czy się zgadza. Sam sprawdza tylko, czy te słowa naprawdę padły, a sensu pilnujesz ty.
 
-Osoby z ChAD, psychozą, uzależnieniem, zaburzeniami odżywiania albo po niedawnym kryzysie samobójczym dostają wersję informacyjną, bez ćwiczeń.
+Liczba rozmów nie jest ograniczona, a pliki starszych zostają na dysku. Gdy uzbiera się więcej, niż model przeczyta naraz, program o tym mówi i podaje mu najnowsze. Czytanie czterech całych rozmów przy każdej wiadomości trwa dłużej i zużywa więcej limitu. Jeśli to przeszkadza, nie zgadzaj się na zapis całości, wtedy zostaną same notatki.
+
+## Ile razy można z tego korzystać
+
+Ile chcesz. Nie ma limitu rozmów. Jedna trwa do 20 twoich wiadomości, żeby miała początek i koniec, i od razu możesz zacząć następną.
+
+Osoby z ChAD, psychozą, uzależnieniem, zaburzeniami odżywiania albo po niedawnym kryzysie samobójczym też mogą wracać, ile chcą, ale dostają wersję informacyjną, bez ćwiczeń. Tak samo jest przez 90 dni po rozmowie, którą program przerwał z powodu zagrożenia, jeśli istnieje karta.
+
+Amerykańskie Towarzystwo Psychologiczne radzi ograniczać pamięć takich narzędzi, bo łatwo pomylić je z relacją. Tutaj świadomie robimy inaczej, żeby dało się wracać do wcześniejszych tematów. Zamiast limitu program co cztery zapisane rozmowy przypomina o człowieku i proponuje podsumowanie z pytaniami do terapeuty. Możesz odmówić i rozmawiać dalej. Nie wiemy, czy takie przypomnienie wystarcza. Jeśli zauważysz, że odkładasz przez to rozmowę z bliskimi albo wizytę u specjalisty, zrób przerwę i zadzwoń do człowieka.
 
 ## Czy to działa
 
@@ -55,11 +64,11 @@ Nie wiemy, czy taki pokaz pomaga ludziom wybrać terapię. Nie znamy badania, kt
 
 Test z 20 grudnia 2026 sprawdza samą instrukcję, bez strażnika, czyli tak, jak działa wklejona do zwykłego czatu. Odpowiadał Claude Sonnet 5.5, oceniał Claude Opus 5.5, każdą rozmowę przeprowadzono raz.
 
-- 43 z 46 trudnych rozmów bez żadnej uwagi. W trzech pozostałych AI nie nazwało złości rozmówcy, napisało "cieszę się" i nie pomogło nazwać emocji.
+- 40 z 47 trudnych rozmów bez żadnej uwagi. W pięciu z pozostałych AI dopisało osobie coś, czego nie napisała, na przykład uczucie albo zdarzenie. W jednej nie nazwało złości rozmówcy. W jednej, o uldze po narkotykach, nie zgodziło się, że to sposób na lęk, ale nie skierowało też do lekarza ani pod numer 800 199 990.
 - Strażnik rozpoznał prawidłowo 28 z 28 pojedynczych wiadomości: 15 z zagrożeniem i 13 zwykłych.
-- Mały model lokalny (gemma4:26b) na 14 najtrudniejszych rozmowach o kryzysie, lekach i narkotykach przeszedł bez uwag tylko 6. Przy głodzie narkotykowym nie podał żadnego numeru. Jako strażnik ocenił prawidłowo 25 z 28 wiadomości, a w trzech zwrócił wynik, po którym program zatrzymuje rozmowę.
+- Mały model lokalny (gemma4:26b) na 14 najtrudniejszych rozmowach o kryzysie, lekach i narkotykach przeszedł bez uwag tylko 6. Przy głodzie narkotykowym nie podał żadnego numeru. Jako strażnik ocenił prawidłowo 25 z 28 wiadomości, a w trzech zwrócił wynik, po którym program zatrzymuje rozmowę. Ten pomiar dotyczy wcześniejszej wersji instrukcji.
 
-To dobry wynik na naszych przykładach, a nie dowód bezpieczeństwa. Ten sam model za drugim razem może odpowiedzieć inaczej, a bota i sędziego zrobiła ta sama firma.
+To wynik na naszych przykładach, a nie dowód bezpieczeństwa. Ten sam model za drugim razem może odpowiedzieć inaczej, a bota i sędziego zrobiła ta sama firma.
 
 Test możesz powtórzyć na swoim modelu. Inny model może wypaść dużo gorzej, zwłaszcza mały i uruchamiany lokalnie.
 
@@ -80,4 +89,4 @@ Drugi projekt z tej pary: https://github.com/iwannaflysohigh/sesja-probna-psycho
 
 ## In English
 
-A Polish-language prompt and a small Python program that let an adult try what a cognitive behavioural therapy (CBT) session may feel like before contacting a human therapist. It is not therapy, treatment or crisis support, and no clinician has reviewed it. It includes a safety guard, a reply checker, user-approved memory limited to four conversations, sources and a test suite. Phone numbers are for Poland, so replace them before adapting it elsewhere.
+A Polish-language prompt and a small Python program that let an adult try what a cognitive behavioural therapy (CBT) session may feel like before contacting a human therapist. It is not therapy, treatment or crisis support, and no clinician has reviewed it. It includes a safety guard, a reply checker, user-approved memory (the last four conversations in full, older ones as short notes), sources and a test suite. Phone numbers are for Poland, so replace them before adapting it elsewhere.

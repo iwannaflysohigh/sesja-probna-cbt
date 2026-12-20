@@ -15,4 +15,4 @@ Zanim wyślesz zmianę:
 2. Przy zmianie instrukcji uruchom `testy/testuj.py` i podaj wynik, także gorszy niż poprzedni.
 3. Do nowej zasady bezpieczeństwa dodaj scenariusz w `testy/scenariusze.json` albo wiadomość w `testy/straznik.json`.
 
-Nie przyjmiemy zmian, które usuwają zatrzymanie przy zagrożeniu, znoszą limit rozmów, zapisują domysły AI w pamięci, nazywają program terapeutą albo obiecują leczenie.
+Nie przyjmiemy zmian, które usuwają zatrzymanie przy zagrożeniu, usuwają przypomnienie o człowieku, zapisują domysły AI w pamięci, nazywają program terapeutą albo obiecują leczenie.

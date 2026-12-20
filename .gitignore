@@ -1,4 +1,5 @@
 __pycache__/
 testy/wynik*.md
 karta.json
+rozmowa-*.json
 analiza-*.md

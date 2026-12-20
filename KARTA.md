@@ -2,7 +2,7 @@
 
 Wzór dla osób, które korzystają ze zwykłego czatu. Skopiuj go do prywatnego pliku poza tym repozytorium. Program `rozmowa.py` prowadzi taką kartę sam.
 
-Nie wpisuj nazwisk, adresów, telefonów ani szczegółów przemocy lub kryzysu. Jeśli ktoś może zajrzeć do twojego komputera, rozważ rozmowy bez karty. Na początku kolejnej rozmowy wklej instrukcję, a pod nią kartę. Najwyżej cztery rozmowy.
+Nie wpisuj nazwisk, adresów, telefonów ani szczegółów przemocy lub kryzysu. Jeśli ktoś może zajrzeć do twojego komputera, rozważ rozmowy bez karty. Na początku kolejnej rozmowy wklej instrukcję, a pod nią kartę. Po każdych czterech rozmowach zatrzymaj się i pomyśl, czy nie pora zabrać tego do człowieka.
 
 ## Ogólne
 
@@ -14,6 +14,7 @@ Nie wpisuj nazwisk, adresów, telefonów ani szczegółów przemocy lub kryzysu.
 ## R1
 
 - Data:
+- Najważniejsze punkty, sprawdzone przeze mnie : wydarzenia, punkty zwrotne, decyzje, co zostało otwarte (najwyżej 8):
 - Moje słowa (najwyżej 5 dokładnych cytatów):
 - Do czego chcę wrócić:
 - Mały krok, który wybieram, i czego się spodziewam:
